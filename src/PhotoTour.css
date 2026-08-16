@@ -1,0 +1,35 @@
+/* .tourPage{
+
+width:100%;
+
+background:#fff;
+
+}
+
+.tourContainer{
+
+max-width:1032px;
+
+margin:0 auto;
+
+padding:28px 24px 80px;
+
+} */
+
+.tourPage {
+    width: 100%;
+
+    min-height: 100vh;
+
+    background: #ffffff;
+}
+
+.tourContainer {
+    width: 100%;
+
+    max-width: 1032px;
+
+    margin: 0 auto;
+
+    padding: 6px 24px 80px;
+}

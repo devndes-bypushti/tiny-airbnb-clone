@@ -1,0 +1,247 @@
+/* =========================================
+   PHOTO TOUR HEADER
+========================================= */
+
+.photoTourHeader {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 2000;
+
+    width: 100%;
+
+    height: 80px;
+
+    background: #ffffff;
+
+    /* No divider line */
+    border: none;
+}
+
+
+/* =========================================
+   HEADER INNER
+========================================= */
+
+.photoTourHeaderInner {
+    position: relative;
+
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 32px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.photoTourBackButton {
+    width: 44px;
+
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: #222222;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.15s ease;
+}
+
+
+.photoTourBackButton:hover {
+    background: #f7f7f7;
+}
+
+
+.photoTourBackButton:active {
+    transform: scale(0.94);
+}
+
+
+.photoTourBackButton svg {
+    width: 20px;
+
+    height: 20px;
+
+    display: block;
+}
+
+
+/* =========================================
+   CENTER TITLE
+========================================= */
+
+.photoTourHeaderTitle {
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    margin: 0;
+
+    color: #222222;
+
+    font-size: 18px;
+
+    line-height: 24px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   RIGHT ACTIONS
+========================================= */
+
+.photoTourHeaderActions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-left: auto;
+}
+
+
+/* =========================================
+   SHARE / HEART BUTTONS
+========================================= */
+
+.photoTourIconButton {
+    width: 44px;
+
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: #222222;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.15s ease;
+}
+
+
+.photoTourIconButton:hover {
+    background: #f7f7f7;
+}
+
+
+.photoTourIconButton:active {
+    transform: scale(0.94);
+}
+
+
+.photoTourIconButton svg {
+    width: 20px;
+
+    height: 20px;
+
+    display: block;
+}
+
+
+/* =========================================
+   CLICK BOUNCE
+========================================= */
+
+.iconBounce {
+    animation: photoTourIconBounce 0.25s ease;
+}
+
+
+@keyframes photoTourIconBounce {
+
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.18);
+    }
+
+    70% {
+        transform: scale(0.92);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================================
+   KEYBOARD FOCUS
+========================================= */
+
+.photoTourBackButton:focus-visible,
+.photoTourIconButton:focus-visible {
+    outline: 2px solid #222222;
+
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .photoTourBackButton,
+    .photoTourIconButton {
+        transition: none;
+    }
+
+    .iconBounce {
+        animation: none;
+    }
+
+}

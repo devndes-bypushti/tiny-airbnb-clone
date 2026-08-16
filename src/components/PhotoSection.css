@@ -1,0 +1,131 @@
+.photoSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 56px;
+    align-items: start;
+
+    padding: 30px 0;
+
+}
+
+
+/* =================================
+   LEFT SIDE
+================================= */
+
+.photoInfo {
+    max-width: 430px;
+}
+
+.photoInfo h2 {
+    margin: 0 0 22px;
+
+    font-size: 31px;
+    line-height: 38px;
+    font-weight: 600;
+
+    color: #222;
+}
+
+.photoAmenities {
+    margin: 0;
+
+    font-size: 15px;
+    line-height: 22px;
+
+    color: #6a6a6a;
+}
+
+
+/* =================================
+   RIGHT SIDE - GALLERY
+================================= */
+
+.photoGallery {
+    max-width: 470px;
+
+    justify-self: end;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+}
+
+
+/* Every image is a button
+   because clicking opens Lightbox */
+
+.photoGalleryItem {
+    padding: 0;
+
+    border: none;
+
+    background: none;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+}
+
+
+/* =================================
+   IMAGE HOVER
+================================= */
+
+.photoGalleryItem img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.3s ease;
+}
+
+.photoGalleryItem:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =================================
+   LARGE TOP IMAGE
+================================= */
+
+.photoGalleryHero {
+    grid-column: 1 / span 2;
+}
+
+.photoGalleryHero img {
+    width: 100%;
+
+    aspect-ratio: 1.5;
+
+    object-fit: cover;
+}
+
+
+/* =================================
+   TWO SMALLER IMAGES
+================================= */
+
+.photoGalleryThumb img {
+    width: 100%;
+
+    aspect-ratio: 1.55;
+
+    object-fit: cover;
+}
+
+
+/* =================================
+   KEYBOARD FOCUS
+================================= */
+
+.photoGalleryItem:focus-visible {
+    outline: 2px solid #222;
+    outline-offset: 3px;
+}

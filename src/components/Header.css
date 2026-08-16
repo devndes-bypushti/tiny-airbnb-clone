@@ -1,0 +1,295 @@
+/* .header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    width:100%;
+    height:80px;
+
+    background:#fff;
+    border-bottom:1px solid #ebebeb;
+} */
+
+.header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    width:100vw;
+    margin-left:calc(50% - 50vw);
+
+    height:94px;
+    background:#fff;
+    border-bottom:1px solid #ebebeb;
+}
+
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.headerInner{
+
+    max-width:1440px;
+
+    height:100%;
+
+    margin:0 auto;
+
+    padding:0 40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.logo img{
+    width:102px;
+    height:auto;
+    display:block;
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+
+.searchBar{
+
+    width:410px;
+
+    height:48px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    background:#fff;
+
+    border:1px solid #dddddd;
+
+    border-radius:999px;
+
+    box-shadow:
+        0 1px 2px rgba(0,0,0,.08),
+        0 4px 12px rgba(0,0,0,.05);
+
+    padding:0 8px;
+
+    flex-shrink:0;
+
+}
+
+.searchBar:hover{
+
+    box-shadow:
+        0 2px 4px rgba(0,0,0,.12),
+        0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.searchBar button{
+
+    border:none;
+    background:none;
+
+    cursor:pointer;
+
+    height:32px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    white-space:nowrap;
+
+    font-size:14px;
+    font-weight:600;
+
+}
+
+/* First button */
+
+.whereBtn{
+
+    width:125px;
+
+    justify-content:flex-start;
+
+    gap:8px;
+
+    padding-left:12px;
+
+}
+
+/* Middle button */
+
+.searchBar button:nth-child(3){
+
+    width:95px;
+
+}
+
+/* Guest button */
+
+.guestBtn{
+
+    width:110px;
+
+    color:#717171;
+
+    font-weight:400;
+
+}
+
+/* Dividers */
+
+.searchBar span{
+
+    width:1px;
+    height:24px;
+
+    background:#dddddd;
+
+    flex-shrink:0;
+
+}
+
+/* Home icon */
+
+.homeIcon{
+
+    font-size:14px;
+
+}
+
+/* Search Icon */
+
+.searchIcon{
+
+    width:32px !important;
+    height:32px !important;
+
+    margin-left:8px;
+
+    border-radius:50% !important;
+
+    background:#FF385C !important;
+
+    color:#fff;
+
+    padding:0 !important;
+
+    flex-shrink:0;
+
+}
+
+.searchIcon svg{
+
+    stroke:white;
+
+}
+
+/* ===========================
+   RIGHT
+=========================== */
+
+.headerRight{
+
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    flex-shrink:0;
+
+}
+.whereBtn p{
+    margin:0;
+}
+
+.hostBtn{
+
+    height:42px;
+
+    padding:0 14px;
+
+    border:none;
+    background:none;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    font-size:14px;
+    font-weight:600;
+
+}
+
+.hostBtn:hover{
+
+    background:#f7f7f7;
+
+}
+
+.iconBtn{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+    background:#f7f7f7;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.iconBtn:hover{
+
+    background:#ebebeb;
+
+}
+
+.menuBtn{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#f7f7f7;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+.menuBtn:hover{
+
+    background:#ebebeb;
+
+}

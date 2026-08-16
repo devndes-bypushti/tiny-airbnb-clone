@@ -1,0 +1,342 @@
+.lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:3000;
+
+    width:100vw;
+
+    height:100vh;
+
+    background:#fff;
+
+    overflow:hidden;
+
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.lightboxHeader{
+
+    position:relative;
+
+    width:100%;
+
+    height:80px;
+
+    display:grid;
+
+    grid-template-columns:1fr auto 1fr;
+
+    align-items:center;
+
+    padding:0 24px 0 24px;
+
+    background:#fff;
+
+    z-index:2;
+
+}
+
+
+.lightboxHeaderButton{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:0;
+
+    border:none;
+
+    background:transparent;
+
+    border-radius:50%;
+
+    color:#222;
+
+    cursor:pointer;
+
+}
+
+
+.lightboxHeaderButton:hover{
+
+    background:#f7f7f7;
+
+}
+
+
+.lightboxHeaderButton:focus-visible{
+
+    outline:2px solid #222;
+
+    outline-offset:2px;
+
+}
+
+
+.lightboxHeaderButton svg{
+
+    width:20px;
+
+    height:20px;
+
+}
+
+
+.lightboxHeaderButton:first-child{
+
+    justify-self:start;
+
+}
+
+
+.lightboxTitle{
+
+    margin:0;
+
+    padding:0;
+
+    justify-self:center;
+
+    font-size:16px;
+
+    line-height:20px;
+
+    font-weight:600;
+
+    color:#222;
+
+}
+
+
+.lightboxHeaderRight{
+
+    justify-self:end;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:24px;
+
+}
+
+
+.lightboxCounter{
+
+    font-size:16px;
+
+    line-height:20px;
+
+    font-weight:500;
+
+    color:#222;
+
+    white-space:nowrap;
+
+}
+
+
+.closeButton svg{
+
+    width:22px;
+
+    height:22px;
+
+    stroke-width:1.8;
+
+}
+
+
+/* =========================
+   IMAGE STAGE
+========================= */
+
+.lightboxStage{
+
+    position:relative;
+
+    width:100%;
+
+    height:calc(100vh - 80px);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:
+
+        24px
+
+        100px
+
+        48px
+
+        100px;
+
+}
+
+
+.lightboxImage{
+
+    display:block;
+
+    max-width:70vw;
+
+    max-height:72vh;
+
+    width:auto;
+
+    height:auto;
+
+    object-fit:contain;
+
+    user-select:none;
+
+    -webkit-user-drag:none;
+
+}
+
+
+/* =========================
+   LEFT / RIGHT ARROWS
+========================= */
+
+.lightboxArrow{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:0;
+
+    border:1px solid #222;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    color:#222;
+
+    cursor:pointer;
+
+    transition:
+
+        background .2s ease,
+
+        transform .2s ease,
+
+        opacity .2s ease;
+
+}
+
+
+.lightboxArrow:hover:not(:disabled){
+
+    background:#f7f7f7;
+
+    transform:translateY(-50%) scale(1.03);
+
+}
+
+
+.lightboxArrow:focus-visible{
+
+    outline:2px solid #222;
+
+    outline-offset:3px;
+
+}
+
+
+.lightboxArrow svg{
+
+    width:24px;
+
+    height:24px;
+
+    stroke-width:1.8;
+
+}
+
+
+.lightboxArrowLeft{
+
+    left:24px;
+
+}
+
+
+.lightboxArrowRight{
+
+    right:24px;
+
+}
+
+
+/* Disabled previous / next button */
+
+.lightboxArrow:disabled,
+
+.lightboxArrow.disabled{
+
+    border-color:#eeeeee;
+
+    background:#fff;
+
+    color:#b8b8b8;
+
+    cursor:default;
+
+    opacity:.9;
+
+}
+
+
+.lightboxArrow:disabled:hover{
+
+    transform:translateY(-50%);
+
+}
+
+
+/* =========================
+   OPTIONAL: REDUCE MOTION
+========================= */
+
+@media (prefers-reduced-motion:reduce){
+
+    .lightboxArrow{
+
+        transition:none;
+
+    }
+
+}
