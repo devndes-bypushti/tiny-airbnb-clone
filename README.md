@@ -1,19 +1,19 @@
 # Tiny Airbnb Clone
 
-A React-based Airbnb-inspired web application focused on recreating the core browsing and property-viewing experience of a modern rental platform.
+A React-based frontend project inspired by Airbnb's property listing experience, focusing on property discovery, image browsing, and interactive photo viewing.
 
 **🔗 Live Demo:** [View the deployed website](https://airbnb-clone-1-wine.vercel.app/)
 
 ## Overview
 
-This project is a frontend implementation of an Airbnb-style property listing experience. It includes a property listing page with a structured photo gallery, photo tour, interactive lightbox, navigation elements, and responsive styling.
+Tiny Airbnb Clone is a frontend implementation of a property listing experience built with React. The project recreates key parts of a modern rental listing interface, including property information, image galleries, photo navigation, and an interactive photo-viewing experience.
 
-The project was built to practice **React component development, frontend implementation, UI structure, and interactive user experiences**.
+The project focuses on building the interface using reusable React components and custom CSS.
 
 ## Features
 
 * Property listing page
-* Responsive property photo gallery
+* Property photo gallery
 * Interactive photo tour
 * Full-screen image lightbox
 * Photo navigation and tabs
@@ -23,12 +23,12 @@ The project was built to practice **React component development, frontend implem
 
 ## Tech Stack
 
-* **React.js**
-* **JavaScript**
-* **HTML**
-* **CSS**
-* **Create React App**
-* **Git & GitHub**
+* React.js
+* JavaScript
+* HTML
+* CSS
+* Create React App
+* Git & GitHub
 
 ## Project Structure
 
@@ -51,6 +51,10 @@ src/
 
 ## Getting Started
 
+### Prerequisites
+
+Make sure you have **Node.js** and **npm** installed on your system.
+
 ### 1. Clone the repository
 
 ```bash
@@ -64,32 +68,34 @@ cd tiny-airbnb-clone
 npm install
 ```
 
+This installs the dependencies specified in `package.json`.
+
 ### 3. Start the development server
 
 ```bash
 npm start
 ```
 
-The application will run locally at:
+The application will be available at:
 
 ```text
 http://localhost:3000
 ```
 
-## Build for Production
+## Production Build
 
-To create an optimized production build:
+To create an optimized production build, run:
 
 ```bash
 npm run build
 ```
 
-The production files will be generated in the `build` directory.
+The production-ready files will be generated in the `build` directory.
 
-## Purpose
+## Project Purpose
 
-This project was created as a hands-on frontend development project to explore how a real-world product interface can be broken down into reusable components and interactive experiences using React.
+This project was developed as a hands-on frontend development project to practice building a real-world interface with React, breaking the interface into reusable components, and implementing interactive image-viewing experiences.
 
 ## Status
 
-**Frontend project — actively developed**
+**Completed**
