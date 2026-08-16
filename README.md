@@ -92,4 +92,4 @@ This project was created as a hands-on frontend development project to explore h
 
 ## Status
 
-🚧 **Frontend project — actively developed**
+**Frontend project — actively developed**
